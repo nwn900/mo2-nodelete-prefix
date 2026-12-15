@@ -1,0 +1,13 @@
+# Build trees
+/build-*/
+/build-package-stage/
+
+# Local MO2 test instances and scratch files
+/.test/
+/sdk/
+
+# IDE / editor state
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
